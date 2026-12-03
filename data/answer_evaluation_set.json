@@ -1,0 +1,84 @@
+
+[
+  {
+    "id": "vpn_authentication",
+    "question": "My VPN authentication is failing. What should I check?",
+    "expected_sources": [
+      "vpn_troubleshooting.md"
+    ],
+    "required_fact_groups": [
+      [
+        "username and password",
+        "credentials"
+      ],
+      [
+        "locked or disabled",
+        "account is locked"
+      ],
+      [
+        "multi-factor authentication",
+        "mfa"
+      ]
+    ]
+  },
+  {
+    "id": "outlook_connection",
+    "question": "Outlook shows disconnected. How can I fix it?",
+    "expected_sources": [
+      "email_troubleshooting.md"
+    ],
+    "required_fact_groups": [
+      [
+        "restart outlook",
+        "restarting outlook"
+      ],
+      [
+        "active network connection",
+        "network connection"
+      ]
+    ]
+  },
+  {
+    "id": "dns_resolution",
+    "question": "Websites cannot be reached because of DNS resolution problems. What should I do?",
+    "expected_sources": [
+      "network_troubleshooting.md"
+    ],
+    "required_fact_groups": [
+      [
+        "dns configuration",
+        "dns settings"
+      ],
+      [
+        "dns server",
+        "dns resolution"
+      ],
+      [
+        "network support team",
+        "contact it support"
+      ]
+    ]
+  },
+  {
+    "id": "locked_account",
+    "question": "My company account is locked after several failed login attempts. What should I do?",
+    "expected_sources": [
+      "account_access_troubleshooting.md"
+    ],
+    "required_fact_groups": [
+      [
+        "unsuccessful login attempts",
+        "failed login attempts"
+      ],
+      [
+        "contact the it support team",
+        "contact it support",
+        "it support team"
+      ],
+      [
+        "account status",
+        "account is locked"
+      ]
+    ]
+  }
+]

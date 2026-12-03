@@ -1,0 +1,35 @@
+
+[
+  {
+    "query": "VPN authentication keeps failing. What credentials should I check?",
+    "relevant_sources": ["vpn_troubleshooting.md"]
+  },
+  {
+    "query": "What should I do if my VPN connection cannot be established?",
+    "relevant_sources": ["vpn_troubleshooting.md"]
+  },
+  {
+    "query": "My emails are not being sent. What should I check?",
+    "relevant_sources": ["email_troubleshooting.md"]
+  },
+  {
+    "query": "Outlook shows disconnected. How can I troubleshoot it?",
+    "relevant_sources": ["email_troubleshooting.md"]
+  },
+  {
+    "query": "My computer has no internet connection. What should I check?",
+    "relevant_sources": ["network_troubleshooting.md"]
+  },
+  {
+    "query": "Websites cannot be reached because of DNS resolution problems.",
+    "relevant_sources": ["network_troubleshooting.md"]
+  },
+  {
+    "query": "My company account is locked after several failed login attempts.",
+    "relevant_sources": ["account_access_troubleshooting.md"]
+  },
+  {
+    "query": "I receive access denied when opening a company resource.",
+    "relevant_sources": ["account_access_troubleshooting.md"]
+  }
+]

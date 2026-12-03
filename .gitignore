@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ChromaDB
+data/chroma/
+
+# SQLite databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Generated evaluation reports
+data/answer_evaluation_report.json
+
+# Logs and temporary files
+*.log
+retrieval_output.txt
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+
+# API and configuration
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+python-dotenv
+
+# HTTP client for Ollama
+httpx
+
+# RAG and vector database
+sentence-transformers
+chromadb
+pypdf
+
+# Ticket database
+sqlalchemy
+
+# Testing
+pytest
+pytest-cov
